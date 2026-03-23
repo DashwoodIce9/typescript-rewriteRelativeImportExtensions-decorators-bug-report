@@ -1,0 +1,4 @@
+bug_report.yml
+.vscode/
+dist/
+node_modules/
